@@ -16,7 +16,6 @@ This project shows a lightweight pipeline for resume ingestion:
 - `controllers/resumeController.js` - Handles upload, parsing, validation and DB insertion.
 - `utils/aiExtractor.js` - Wrapper around OpenAI Chat Completions to parse resume text into JSON.
 - `models/db.js` - MySQL connection pool (used by controllers).
-- `config/db.js` - (duplicate) MySQL connection pool (identical to `models/db.js`).
 - `.env` - Environment variables (ignored by git).
 - `package.json` - Project manifest and dependencies.
 
